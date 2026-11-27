@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tô no Cristo - Cardápio Digital</title>
+    <meta name="description" content="Aqui o nosso ingrediente principal é o AMOR! Cardápio digital - Praça do Cristo.">
+    
+    <!-- Google Fonts para reproduzir a tipografia do cartaz -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Montserrat:ital,wght@0,600;0,800;0,900;1,900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-yellow-light: #FFF338;
+            --bg-yellow-main: #FFD600;
+            --bg-yellow-dark: #F59E0B;
+            --black-ink: #111111;
+            --black-card: #1A1A1A;
+            --white: #FFFFFF;
+            --whatsapp-green: #25D366;
+            --whatsapp-dark: #128C7E;
+            --box-highlight: rgba(255, 255, 255, 0.55);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(circle at top center, var(--bg-yellow-light) 0%, var(--bg-yellow-main) 55%, var(--bg-yellow-dark) 100%);
+            background-attachment: fixed;
+            color: var(--black-ink);
+            min-height: 100vh;
+            padding-bottom: 100px;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 20px 16px;
+        }
+
+        /* ================= HEADER & LOGO ================= */
+        header {
+            text-align: center;
+            margin-bottom: 24px;
+            position: relative;
+        }
+
+        .logo-wrapper {
+            display: inline-block;
+            position: relative;
+            margin: 0 auto 10px;
+            max-width: 340px;
+            width: 100%;
+        }
+
+        /* Ilustração Vetorial do Cristo + Palmeiras */
+        .cristo-illustration {
+            width: 240px;
+            height: 110px;
+            margin: 0 auto -22px;
+            display: block;
+            filter: drop-shadow(0 4px 4px rgba(0,0,0,0.15));
+        }
+
+        .logo-text-group {
+            position: relative;
+            z-index: 2;
+            transform: rotate(-3deg);
+        }
+
+        .logo-to-no {
+            display: inline-block;
+            background: var(--black-ink);
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 1.35rem;
+            padding: 2px 14px;
+            border-radius: 6px;
+            letter-spacing: 1px;
+            margin-bottom: -10px;
+            position: relative;
+            z-index: 3;
+            box-shadow: 0 3px 0 rgba(0,0,0,0.3);
+        }
+
+        .logo-cristo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 3.6rem;
+            line-height: 0.95;
+            letter-spacing: -1px;
+            background: linear-gradient(180deg, #FFFFFF 15%, #FFF200 55%, #FFAA00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            -webkit-text-stroke: 3px var(--black-ink);
+            paint-order: stroke fill;
+            filter: drop-shadow(3px 5px 0px var(--black-ink));
+            display: block;
+        }
+
+        .slogan-top {
+            font-family: 'Caveat', cursive;
+            font-size: 1.85rem;
+            font-weight: 700;
+            line-height: 1.05;
+            color: var(--black-ink);
+            transform: rotate(-3deg);
+            margin-top: 12px;
+            display: inline-block;
+        }
+
+        .slogan-top strong {
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+        }
+
+        /* ================= BOTÃO WHATSAPP TOPO ================= */
+        .quick-contact-bar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn-wpp-direct {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--black-ink);
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 10px 18px;
+            border-radius: 50px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-wpp-direct:hover {
+            transform: translateY(-2px);
+            background: #222;
+        }
+
+        .btn-wpp-direct svg {
+            fill: var(--whatsapp-green);
+            width: 20px;
+            height: 20px;
+        }
+
+        /* ================= BANNERS DE CATEGORIA (PINCELADA) ================= */
+        .category-section {
+            margin-bottom: 28px;
+        }
+
+        .brush-banner {
+            background: var(--black-ink);
+            color: var(--white);
+            padding: 12px 24px;
+            border-radius: 14px 4px 16px 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            box-shadow: 4px 5px 0px rgba(0,0,0,0.2);
+            transform: rotate(-0.8deg);
+            position: relative;
+        }
+
+        .brush-banner h2 {
+            font-family: 'Caveat', cursive;
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            line-height: 1;
+        }
+
+        .brush-banner svg {
+            width: 30px;
+            height: 30px;
+            stroke: var(--bg-yellow-light);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        /* ================= LISTA DE ITENS ================= */
+        .menu-list {
+            background: var(--box-highlight);
+            backdrop-filter: blur(4px);
+            border: 2px solid rgba(17, 17, 17, 0.15);
+            border-radius: 16px;
+            padding: 10px 14px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 4px;
+            border-bottom: 2px dotted rgba(17, 17, 17, 0.35);
+            gap: 10px;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-title {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.15rem;
+            letter-spacing: 0.4px;
+            color: var(--black-ink);
+            text-transform: uppercase;
+            line-height: 1.15;
+        }
+
+        .item-sub {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #2B2B2B;
+            text-transform: uppercase;
+            margin-top: 2px;
+            display: block;
+        }
+
+        .item-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .item-price {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.2rem;
+            color: var(--black-ink);
+            background: var(--bg-yellow-light);
+            padding: 4px 10px;
+            border-radius: 8px;
+            border: 1.5px solid var(--black-ink);
+            white-space: nowrap;
+        }
+
+        /* Controles de Quantidade */
+        .qty-control {
+            display: flex;
+            align-items: center;
+            background: var(--black-ink);
+            border-radius: 8px;
+            overflow: hidden;
+            height: 34px;
+        }
+
+        .qty-btn {
+            background: transparent;
+            border: none;
+            color: var(--white);
+            font-weight: 900;
+            font-size: 1.1rem;
+            width: 30px;
+            height: 100%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.15s;
+        }
+
+        .qty-btn:hover {
+            background: #333;
+        }
+
+        .qty-btn:active {
+            background: var(--bg-yellow-main);
+            color: var(--black-ink);
+        }
+
+        .qty-val {
+            color: var(--bg-yellow-light);
+            font-weight: 800;
+            font-size: 0.9rem;
+            min-width: 22px;
+            text-align: center;
+        }
+
+        /* ================= SLOGAN INFERIOR & RODAPÉ ================= */
+        .slogan-bottom {
+            text-align: center;
+            font-family: 'Caveat', cursive;
+            font-size: 1.9rem;
+            font-weight: 700;
+            line-height: 1.1;
+            margin: 24px 0;
+            transform: rotate(-2deg);
+        }
+
+        .footer-card {
+            background: var(--black-ink);
+            color: var(--white);
+            border-radius: 16px;
+            padding: 18px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .footer-row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-family: 'Anton', sans-serif;
+            font-size: 1.25rem;
+            letter-spacing: 0.8px;
+        }
+
+        .footer-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .footer-item:hover {
+            color: var(--bg-yellow-light);
+        }
+
+        .footer-divider {
+            color: var(--bg-yellow-main);
+            font-weight: 900;
+        }
+
+        /* ================= BARRA FLUTUANTE DO CARRINHO ================= */
+        .cart-bar {
+            position: fixed;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%) translateY(120px);
+            width: calc(100% - 32px);
+            max-width: 648px;
+            background: var(--black-ink);
+            color: var(--white);
+            padding: 14px 20px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+            border: 2px solid var(--bg-yellow-light);
+            z-index: 999;
+            transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .cart-bar.visible {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .cart-summary {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-count {
+            font-size: 0.8rem;
+            color: var(--bg-yellow-light);
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .cart-total {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.4rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-checkout {
+            background: var(--whatsapp-green);
+            color: var(--black-ink);
+            border: none;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 0.95rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-checkout:hover {
+            background: #2ee673;
+            transform: scale(1.03);
+        }
+
+        /* ================= MODAL DE FINALIZAÇÃO ================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 1000;
+        }
+
+        .modal-overlay.open {
+            display: flex;
+        }
+
+        .modal-box {
+            background: var(--white);
+            color: var(--black-ink);
+            width: 100%;
+            max-width: 460px;
+            border-radius: 20px;
+            padding: 24px;
+            border: 3px solid var(--black-ink);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .modal-header h3 {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .btn-close {
+            background: #eee;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            font-weight: 900;
+            cursor: pointer;
+        }
+
+        .order-review {
+            background: #FFFBE6;
+            border: 1.5px dashed var(--black-ink);
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+        }
+
+        .order-review-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .form-group {
+            margin-bottom: 12px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--black-ink);
+        }
+
+        .btn-send-wpp {
+            width: 100%;
+            background: var(--whatsapp-green);
+            color: var(--black-ink);
+            border: 2px solid var(--black-ink);
+            padding: 14px;
+            border-radius: 12px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 480px) {
+            .logo-cristo { font-size: 3rem; }
+            .footer-divider { display: none; }
+            .footer-row { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- CABEÇALHO E LOGOTIPO -->
+    <header>
+        <div class="logo-wrapper">
+            <!-- Ilustração Vetorial do Cristo Redentor e Palmeiras -->
+            <svg class="cristo-illustration" viewBox="0 0 300 130" xmlns="http://www.w3.org/2000/svg">
+                <!-- Palmeira Esquerda -->
+                <g fill="#11111
